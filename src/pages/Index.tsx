@@ -74,7 +74,7 @@ const Index = () => {
                   period="Sept 2025 — Dec 2025"
                   title="Software Engineer Intern"
                   company="H-E-B"
-                  description="Developed and deployed a full-stack vendor submission platform for H-E-B's Quest for Texas Best competition. Implemented secure authentication, containerized services, and CI/CD pipelines, ensuring smooth onboarding and reliable performance for 600+ vendors."
+                  description="Engineered production Python/FastAPI features for a vendor platform serving 50 live users across 200 accounts, partnering with business stakeholders to translate workflow requirements into shipped functionality. Shipped authentication and session APIs across vendor and evaluation workflows, and added 44+ PyTest checks to GitLab CI/CD, blocking 24 regressions pre-merge and improving release confidence."
                   technologies={["JavaScript", "TypeScript", "FastAPI", "Flyway", "Docker", "DBeaver"]}
                 />
                 <ExperienceCard
